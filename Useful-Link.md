@@ -1,1 +1,1 @@
-Welcome to the CNU_MASTER_DEGREE wiki!
+https://github.com/naldeborgh7575/brain_segmentation
