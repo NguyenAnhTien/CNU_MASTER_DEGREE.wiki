@@ -1,0 +1,7 @@
+https://github.com/naldeborgh7575/brain_segmentation
+
+==================================================
+Brain tumor segmentation with Deep Neural Networks
+==================================================
+https://github.com/e271141/BRATS
+http://www.medicalimageanalysisjournal.com/article/S1361-8415(16)30033-0/pdf
