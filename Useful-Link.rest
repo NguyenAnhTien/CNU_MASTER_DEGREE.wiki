@@ -21,3 +21,8 @@ https://github.com/zsdonghao/u-net-brain-tumor
 Automatic Brain Tumor Segmentation
 ==================================
 https://github.com/naldeborgh7575/brain_segmentation
+
+===================
+BrainTumorDetection
+===================
+https://github.com/aqader/BCDetect
