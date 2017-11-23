@@ -3,3 +3,9 @@ Measuring size of objects in an image with OpenCV
 -------------------------------------------------
 
 https://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/
+
+----------------
+Geometric optics
+----------------
+
+https://www.khanacademy.org/science/physics/geometric-optics
