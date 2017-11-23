@@ -15,3 +15,9 @@ Image Analysis and Computer Vision
 ----------------------------------
 
 https://classes.soe.ucsc.edu/cmpe264/Fall06/
+
+-----------------------------------------------
+Epipolar Geometry and the Eight-Point Algorithm
+-----------------------------------------------
+
+https://classes.soe.ucsc.edu/cmpe264/Fall06/Lec9.pdf
