@@ -9,3 +9,9 @@ Geometric optics
 ----------------
 
 https://www.khanacademy.org/science/physics/geometric-optics
+
+----------------------------------
+Image Analysis and Computer Vision
+----------------------------------
+
+https://classes.soe.ucsc.edu/cmpe264/Fall06/
