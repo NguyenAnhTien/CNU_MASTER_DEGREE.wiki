@@ -111,3 +111,15 @@ https://github.com/mxgrms/StereoCalibration-and-Reconstruction
 3D_reconstruction
 =================
 https://github.com/psaraf92/3D_reconstruction
+
+=====================================================
+Fruit Recognition Based On Convolution Neural Network
+=====================================================
+ 
+http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7603144
+
+=========================================================
+Food Image Recognition with Convolutional Neural Networks
+=========================================================
+
+http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7518318
