@@ -132,6 +132,6 @@ http://ijarcet.org/wp-content/uploads/IJARCET-VOL-3-ISSUE-7-2352-2356.pdf
 
 ====================================================================
 Food Image Recognition by Using Convolutional Neural Networks (CNNs)
-=====================================================================
+====================================================================
 
 https://arxiv.org/pdf/1612.00983.pdf
