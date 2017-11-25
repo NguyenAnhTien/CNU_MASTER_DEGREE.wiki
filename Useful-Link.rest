@@ -123,3 +123,15 @@ Food Image Recognition with Convolutional Neural Networks
 =========================================================
 
 http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7518318
+
+============================================================================
+A Completion on Fruit Recognition System Using K-Nearest Neighbors Algorithm
+============================================================================
+
+http://ijarcet.org/wp-content/uploads/IJARCET-VOL-3-ISSUE-7-2352-2356.pdf
+
+====================================================================
+Food Image Recognition by Using Convolutional Neural Networks (CNNs)
+=====================================================================
+
+https://arxiv.org/pdf/1612.00983.pdf
