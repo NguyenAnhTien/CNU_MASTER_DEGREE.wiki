@@ -141,3 +141,16 @@ fruits_classification
 =====================
 
 https://github.com/yc930401/fruits_classification
+
+============================================
+Improving Palliative Care with Deep Learning
+============================================
+
+https://arxiv.org/abs/1711.06402?t=1&cn=ZmxleGlibGVfcmVjcw%3D%3D&refsrc=email&iid=4178fbb110f8419890cfe7196965b43a&uid=2574370087&nid=244+272699400
+
+=================
+vehicle-detection
+=================
+
+https://github.com/JunshengFu/vehicle-detection
+http://ai.stanford.edu/~jkrause/cars/car_dataset.html
