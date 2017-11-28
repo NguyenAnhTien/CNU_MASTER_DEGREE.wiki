@@ -154,3 +154,4 @@ vehicle-detection
 
 https://github.com/JunshengFu/vehicle-detection
 http://ai.stanford.edu/~jkrause/cars/car_dataset.html
+https://github.com/ckirksey3/vehicle-detection-with-svm
