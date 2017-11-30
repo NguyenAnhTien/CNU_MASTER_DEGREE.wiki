@@ -155,6 +155,7 @@ vehicle-detection
 https://github.com/JunshengFu/vehicle-detection
 http://ai.stanford.edu/~jkrause/cars/car_dataset.html
 https://github.com/ckirksey3/vehicle-detection-with-svm
+https://medium.com/@ksakmann/vehicle-detection-and-tracking-using-hog-features-svm-vs-yolo-73e1ccb35866
 
 =========================================
 Augmented Reality using OpenCV and Python
