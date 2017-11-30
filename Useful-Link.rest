@@ -162,3 +162,9 @@ Augmented Reality using OpenCV and Python
 =========================================
 
 https://rdmilligan.wordpress.com/2015/07/31/3d-augmented-reality-using-opencv-and-python/
+
+=============================
+INTRODUCTION TO DEEP LEARNING
+=============================
+
+http://uvadlc.github.io/
