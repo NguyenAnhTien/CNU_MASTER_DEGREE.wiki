@@ -155,3 +155,9 @@ vehicle-detection
 https://github.com/JunshengFu/vehicle-detection
 http://ai.stanford.edu/~jkrause/cars/car_dataset.html
 https://github.com/ckirksey3/vehicle-detection-with-svm
+
+=========================================
+Augmented Reality using OpenCV and Python
+=========================================
+
+https://rdmilligan.wordpress.com/2015/07/31/3d-augmented-reality-using-opencv-and-python/
